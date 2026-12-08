@@ -5,7 +5,7 @@
 
 **A retro, Pokémon-inspired memory card game. Flip cards, find pairs, and catch them all!**
 
-[![Play Now](https://img.shields.io/badge/▶%20PLAY%20NOW-E3350D?style=for-the-badge&labelColor=222224)](YOUR-GAME-LINK)
+[![Play Now](https://img.shields.io/badge/▶%20PLAY%20NOW-E3350D?style=for-the-badge&labelColor=222224)](https://play.unity.com/en/games/06096f94-10bc-49f5-9556-454914e07c55/poke-memory-match)
 ![Made with Unity Spark](https://img.shields.io/badge/Made%20with-Unity%20Spark-2A75BB?style=for-the-badge&labelColor=222224)
 ![Platform](https://img.shields.io/badge/Platform-Web%20Browser-FFCB05?style=for-the-badge&labelColor=222224)
 
@@ -24,7 +24,7 @@ one is, and match every pair to win. Each match plays that Pokémon's own cry.
 Play on your own against the clock, take on a computer opponent, or challenge a friend
 on the same screen.
 
-▶️ **[Play it in your browser](YOUR-GAME-LINK)**. No download or install needed.
+▶️ **[Play it in your browser](https://play.unity.com/en/games/06096f94-10bc-49f5-9556-454914e07c55/poke-memory-match)**. No download or install needed.
 
 ---
 
